@@ -1,0 +1,13 @@
+__pycache__/
+*.pyc
+.venv/
+venv/
+.git/
+*.log
+bot_stdout.log
+bot.pid
+data/
+cookies*.txt
+*.cookies
+spotify-telegram-bot.zip
+tests/__pycache__/

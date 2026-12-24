@@ -1,0 +1,17 @@
+{
+  "bot_token": "PASTE_BOT_TOKEN_HERE",
+  "proxy": "",
+  "max_audio_mb": 48,
+  "search_limit": 10,
+  "search_cache_ttl": 600,
+  "download_timeout": 180,
+  "temp_dir": "data/tmp",
+  "db_path": "data/spotify_bot.db",
+  "allow_preview": false,
+  "invidious_fallback": true,
+  "youtube_cookies_file": "",
+  "youtube_cookies_from_browser": "",
+  "upload_timeout": 300,
+  "max_concurrent_downloads": 6,
+  "max_concurrent_per_user": 2
+}

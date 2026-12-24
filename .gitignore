@@ -1,0 +1,14 @@
+__pycache__/
+*.pyc
+.venv/
+venv/
+config.json
+cookies*.txt
+*.cookies
+bot.log
+bot_stdout.log
+bot.pid
+*.log
+data/
+assets/banner.gif
+assets/banner.png
